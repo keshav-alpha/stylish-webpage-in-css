@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Stylish Webpage Example</title>
+
+  <!-- Internal CSS -->
+  <style>
+    body {
+      background: linear-gradient(to right, #74ebd5, #ACB6E5); /* attractive gradient */
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      font-size: 16px;
+      color: #333;
+      margin: 0;
+      padding: 0 20px;
+    }
+
+    header {
+      background-color: rgba(255, 255, 255, 0.9);
+      text-align: center;
+      padding: 40px 20px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+
+    h1 {
+      font-size: 2.5em;
+      font-weight: bold;
+      color: #2c3e50;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 1.1em;
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+
+    .highlight {
+      background-color: #fff176;
+      font-weight: bold;
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+
+    .external-style {
+      background-color: #ffffffaa;
+      font-size: 1.2em;
+      font-family: 'Courier New', Courier, monospace;
+      color: #00796b;
+      padding: 15px;
+      border-left: 5px solid #004d40;
+      border-radius: 5px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9em;
+      color: #444;
+      background-color: rgba(255, 255, 255, 0.7);
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <!-- Inline CSS example (used here inside h1) -->
+    <h1 style="color: #1abc9c;">Welcome to My Stylish Webpage</h1>
+    <p>Your all-in-one demo of CSS: inline, internal, and external merged.</p>
+  </header>
+
+  <main>
+    <p>This is a sample paragraph demonstrating <span class="highlight">internal CSS</span> and 
+      <strong style="color: crimson;">inline styling</strong>.</p>
+
+    <p class="external-style">
+      This paragraph mimics external CSS (now merged here). It uses monospace font, soft background, and a styled border.
+    </p>
+  </main>
+
+  <footer>
+    &copy; 2025 Stylish Webpage. All rights reserved.
+  </footer>
+
+</body>
+</html>
